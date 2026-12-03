@@ -1,3 +1,10 @@
+# Local-only files
+.env.*
+.secrets
+node_modules/
+build/
+dist/
+
 # ---- secrets ----
 .env
 *.pem
